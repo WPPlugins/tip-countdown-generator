@@ -1,0 +1,548 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: WIP\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-23 21:05+0200\n"
+"PO-Revision-Date: 2015-02-05 17:47+0100\n"
+"Last-Translator: Alessandro Vellutini <vellutini@hotmail.it>\n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-KeywordsList: __;gettext;gettext_noop;_e;esc_html__;esc_attr__\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Generator: Poedit 3.4.2\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: core/admin/panel.php:18 core/admin/panel.php:74 core/admin/panel.php:78
+msgid "Countdown generator"
+msgstr ""
+
+#: core/admin/panel.php:19
+msgid "Import/Export"
+msgstr ""
+
+#: core/admin/panel.php:106 core/admin/panel.php:110
+msgid "Import / Export"
+msgstr ""
+
+#: core/includes/class-frontend.php:366 core/includes/class-panel.php:2187
+#: core/includes/class-panel.php:2273 core/includes/class-panel.php:2295
+msgid "Days"
+msgstr ""
+
+#: core/includes/class-frontend.php:367 core/includes/class-panel.php:2191
+#: core/includes/class-panel.php:2277 core/includes/class-panel.php:2299
+msgid "Hours"
+msgstr ""
+
+#: core/includes/class-frontend.php:368 core/includes/class-panel.php:2195
+#: core/includes/class-panel.php:2281 core/includes/class-panel.php:2303
+msgid "Minutes"
+msgstr ""
+
+#: core/includes/class-frontend.php:369 core/includes/class-panel.php:2199
+#: core/includes/class-panel.php:2285 core/includes/class-panel.php:2307
+msgid "Seconds"
+msgstr ""
+
+#: core/includes/class-panel.php:150 core/includes/class-panel.php:151
+msgid "TIP Plugins"
+msgstr ""
+
+#: core/includes/class-panel.php:163 core/includes/class-panel.php:164
+#: core/includes/class-panel.php:1570
+msgid "TIP Countdown Generator"
+msgstr ""
+
+#: core/includes/class-panel.php:197
+msgid "Do you want to export the plugin settings?"
+msgstr ""
+
+#: core/includes/class-panel.php:198
+msgid "Do you want to restore the plugin settings?"
+msgstr ""
+
+#: core/includes/class-panel.php:400
+msgid "Security check failed."
+msgstr ""
+
+#: core/includes/class-panel.php:639 core/includes/class-panel.php:1170
+#: core/includes/class-panel.php:1374 core/includes/class-panel.php:1902
+#: core/includes/class-tracking.php:101
+#, php-format
+msgid "Countdown %d"
+msgstr ""
+
+#: core/includes/class-panel.php:1280
+msgid "Settings restored."
+msgstr ""
+
+#: core/includes/class-panel.php:1319
+msgid "Backup imported successfully."
+msgstr ""
+
+#: core/includes/class-panel.php:1320
+msgid "Invalid backup file."
+msgstr ""
+
+#: core/includes/class-panel.php:1376
+#, php-format
+msgid "Copy of %s"
+msgstr ""
+
+#: core/includes/class-panel.php:1458 core/includes/class-panel.php:1466
+msgid "Options saved successfully."
+msgstr ""
+
+#: core/includes/class-panel.php:1571
+msgid "Version: "
+msgstr ""
+
+#: core/includes/class-panel.php:1572
+msgid "by ThemeinProgress"
+msgstr ""
+
+#: core/includes/class-panel.php:1719
+msgid "Status:"
+msgstr ""
+
+#: core/includes/class-panel.php:1738
+msgid "Activate"
+msgstr ""
+
+#: core/includes/class-panel.php:1739
+msgid "Deactivate & Delete"
+msgstr ""
+
+#: core/includes/class-panel.php:1740
+msgid "Delete only the saved key"
+msgstr ""
+
+#: core/includes/class-panel.php:1755 core/includes/class-panel.php:1770
+msgid "Export settings"
+msgstr ""
+
+#: core/includes/class-panel.php:1769
+msgid "Download a backup copy of the current plugin settings."
+msgstr ""
+
+#: core/includes/class-panel.php:1778 core/includes/class-panel.php:1793
+msgid "Reset settings"
+msgstr ""
+
+#: core/includes/class-panel.php:1792
+msgid "Restore the plugin options to their initial values."
+msgstr ""
+
+#: core/includes/class-panel.php:1801 core/includes/class-panel.php:1807
+msgid "Import settings"
+msgstr ""
+
+#: core/includes/class-panel.php:1805
+msgid "Upload a previously exported backup file to restore the configuration."
+msgstr ""
+
+#: core/includes/class-panel.php:1860
+msgid "Save"
+msgstr ""
+
+#: core/includes/class-panel.php:1861
+msgid "Save and exit"
+msgstr ""
+
+#: core/includes/class-panel.php:1862
+msgid "Exit"
+msgstr ""
+
+#: core/includes/class-panel.php:1863
+msgid "Duplicate"
+msgstr ""
+
+#: core/includes/class-panel.php:1864
+msgid "Delete"
+msgstr ""
+
+#: core/includes/class-panel.php:1917
+msgid "Shortcode countdown"
+msgstr ""
+
+#: core/includes/class-panel.php:1927
+msgid "New countdown"
+msgstr ""
+
+#: core/includes/class-panel.php:1940
+msgid "General"
+msgstr ""
+
+#: core/includes/class-panel.php:1945
+msgid "Countdown title"
+msgstr ""
+
+#: core/includes/class-panel.php:1950
+msgid "Only used internally in the panel."
+msgstr ""
+
+#: core/includes/class-panel.php:1961
+msgid "ID countdown"
+msgstr ""
+
+#: core/includes/class-panel.php:1966
+msgid "Used to distinguish different countdowns and for evergreen tracking."
+msgstr ""
+
+#: core/includes/class-panel.php:1976
+msgid "Appearance"
+msgstr ""
+
+#: core/includes/class-panel.php:1981
+msgid "Countdown template"
+msgstr ""
+
+#: core/includes/class-panel.php:1986
+msgid "Standard"
+msgstr ""
+
+#: core/includes/class-panel.php:1987
+msgid "Animated Flip"
+msgstr ""
+
+#: core/includes/class-panel.php:1988
+msgid "Flip Clock"
+msgstr ""
+
+#: core/includes/class-panel.php:1989
+msgid "Typewriter"
+msgstr ""
+
+#: core/includes/class-panel.php:1990
+msgid "Paper"
+msgstr ""
+
+#: core/includes/class-panel.php:1994
+msgid "Choose the front-end countdown layout."
+msgstr ""
+
+#: core/includes/class-panel.php:1603
+msgid "Alignment"
+msgstr ""
+
+#: core/includes/class-panel.php:1608
+msgid "Left alignment"
+msgstr ""
+
+#: core/includes/class-panel.php:1609
+msgid "Center alignment"
+msgstr ""
+
+#: core/includes/class-panel.php:1610
+msgid "Right alignment"
+msgstr ""
+
+#: core/includes/class-panel.php:2004
+msgid "Separators"
+msgstr ""
+
+#: core/includes/class-panel.php:2009
+msgid "Enabled"
+msgstr ""
+
+#: core/includes/class-panel.php:2010
+msgid "Disabled"
+msgstr ""
+
+#: core/includes/class-panel.php:2013
+msgid "Shows real colon separators between time cells."
+msgstr ""
+
+#: core/includes/class-panel.php:2023
+msgid "Number font size"
+msgstr ""
+
+#: core/includes/class-panel.php:2037
+msgid "Label font size"
+msgstr ""
+
+#: core/includes/class-panel.php:2051
+msgid "Cell background color"
+msgstr ""
+
+#: core/includes/class-panel.php:2065
+msgid "Number text color"
+msgstr ""
+
+#: core/includes/class-panel.php:2079
+msgid "Label text color"
+msgstr ""
+
+#: core/includes/class-panel.php:2093
+msgid "Separator text color"
+msgstr ""
+
+#: core/includes/class-panel.php:2107
+msgid "Border radius"
+msgstr ""
+
+#: core/includes/class-panel.php:2112
+msgid "These values are applied on the front end through inline CSS generated with wp_add_inline_style."
+msgstr ""
+
+#: core/includes/class-panel.php:2122
+msgid "Margin top"
+msgstr ""
+
+#: core/includes/class-panel.php:2136
+msgid "Margin bottom"
+msgstr ""
+
+#: core/includes/class-panel.php:2150
+msgid "Timer"
+msgstr ""
+
+#: core/includes/class-panel.php:2156
+msgid "Countdown type"
+msgstr ""
+
+#: core/includes/class-panel.php:2161
+msgid "Evergreen"
+msgstr ""
+
+#: core/includes/class-panel.php:2162
+msgid "Specific date"
+msgstr ""
+
+#: core/includes/class-panel.php:2163
+msgid "Recurring"
+msgstr ""
+
+#: core/includes/class-panel.php:2166
+msgid "Choose whether to use a visitor-specific evergreen countdown or a fixed date."
+msgstr ""
+
+#: core/includes/class-panel.php:2181
+msgid "Evergreen duration (DD / HH / MM / SS)"
+msgstr ""
+
+#: core/includes/class-panel.php:2203
+msgid "Set each field separately. The countdown starts from the visitor's first visit according to the selected tracking method."
+msgstr ""
+
+#: core/includes/class-panel.php:2213
+msgid "Tracking method"
+msgstr ""
+
+#: core/includes/class-panel.php:2218
+msgid "Cookie"
+msgstr ""
+
+#: core/includes/class-panel.php:2219
+msgid "IP"
+msgstr ""
+
+#: core/includes/class-panel.php:2220
+msgid "Cookie or IP"
+msgstr ""
+
+#: core/includes/class-panel.php:2224
+msgid "Choose whether the evergreen timer is tracked by browser cookie, IP address, or the earliest value between cookie and IP."
+msgstr ""
+
+#: core/includes/class-panel.php:2236
+msgid "End date/time"
+msgstr ""
+
+#: core/includes/class-panel.php:2241
+msgid "Choose the end date for the absolute countdown. Uses the site timezone."
+msgstr ""
+
+#: core/includes/class-panel.php:2253
+msgid "Recurrence"
+msgstr ""
+
+#: core/includes/class-panel.php:2259
+msgid "Repeat every"
+msgstr ""
+
+#: core/includes/class-panel.php:2262
+msgid "Day(s)"
+msgstr ""
+
+#: core/includes/class-panel.php:2263
+msgid "Week(s)"
+msgstr ""
+
+#: core/includes/class-panel.php:2270
+msgid "Duration"
+msgstr ""
+
+#: core/includes/class-panel.php:2292
+msgid "Restart delay"
+msgstr ""
+
+#: core/includes/class-panel.php:2315
+msgid "Sunday"
+msgstr ""
+
+#: core/includes/class-panel.php:2316
+msgid "Monday"
+msgstr ""
+
+#: core/includes/class-panel.php:2317
+msgid "Tuesday"
+msgstr ""
+
+#: core/includes/class-panel.php:2318
+msgid "Wednesday"
+msgstr ""
+
+#: core/includes/class-panel.php:2319
+msgid "Thursday"
+msgstr ""
+
+#: core/includes/class-panel.php:2320
+msgid "Friday"
+msgstr ""
+
+#: core/includes/class-panel.php:2321
+msgid "Saturday"
+msgstr ""
+
+#: core/includes/class-panel.php:2324
+msgid "Run on days"
+msgstr ""
+
+#: core/includes/class-panel.php:2338
+msgid "On the unselected day(s):"
+msgstr ""
+
+#: core/includes/class-panel.php:2341
+msgid "Countdown to the next selected day"
+msgstr ""
+
+#: core/includes/class-panel.php:2345
+msgid "Hide the countdown timer"
+msgstr ""
+
+#: core/includes/class-panel.php:2352
+msgid "Before the countdown starts"
+msgstr ""
+
+#: core/includes/class-panel.php:2354
+msgid "Hide timer completely"
+msgstr ""
+
+#: core/includes/class-panel.php:2355
+msgid "Show message only"
+msgstr ""
+
+#: core/includes/class-panel.php:2356
+msgid "Show message and countdown to start"
+msgstr ""
+
+#: core/includes/class-panel.php:2362
+msgid "Waiting message"
+msgstr ""
+
+#: core/includes/class-panel.php:2364
+msgid "Shown while the timer is waiting for the configured start time when the selected behavior includes a message."
+msgstr ""
+
+#: core/includes/class-panel.php:2367
+msgid "The countdown only runs on selected days and follows the configured duration and pause windows."
+msgstr ""
+
+#: core/includes/class-panel.php:2381
+msgid "Schedule"
+msgstr ""
+
+#: core/includes/class-panel.php:2388
+msgid "Start date/time"
+msgstr ""
+
+#: core/includes/class-panel.php:2394
+msgid "Timezone"
+msgstr ""
+
+#: core/includes/class-panel.php:2397
+msgid "Use the site timezone"
+msgstr ""
+
+#: core/includes/class-panel.php:2401 core/includes/class-panel.php:2407
+msgid "Custom timezone"
+msgstr ""
+
+#: core/includes/class-panel.php:2412
+msgid "Ends"
+msgstr ""
+
+#: core/includes/class-panel.php:2415
+msgid "Never"
+msgstr ""
+
+#: core/includes/class-panel.php:2419
+msgid "After"
+msgstr ""
+
+#: core/includes/class-panel.php:2421
+msgid "recurrences"
+msgstr ""
+
+#: core/includes/class-panel.php:2425
+msgid "On"
+msgstr ""
+
+#: core/includes/class-panel.php:2430
+msgid "The countdown restarts according to the defined schedule until the end condition is reached."
+msgstr ""
+
+#: core/includes/class-panel.php:2446
+msgid "Action on expiry"
+msgstr ""
+
+#: core/includes/class-panel.php:2451
+msgid "Do nothing"
+msgstr ""
+
+#: core/includes/class-panel.php:2452
+msgid "Hide the timer"
+msgstr ""
+
+#: core/includes/class-panel.php:2453
+msgid "Redirect to a URL"
+msgstr ""
+
+#: core/includes/class-panel.php:2454
+msgid "Display a message"
+msgstr ""
+
+#: core/includes/class-panel.php:2468
+msgid "Redirect URL"
+msgstr ""
+
+#: core/includes/class-panel.php:2503
+msgid "Shown in place of the timer when the countdown expires."
+msgstr ""
+
+#: core/includes/class-panel.php:2513
+msgid "Shortcode"
+msgstr ""
+
+#: core/includes/class-panel.php:2522
+msgid "Generated shortcode"
+msgstr ""
+
+#: core/includes/class-panel.php:2527
+msgid "Copy and paste this shortcode into any page."
+msgstr ""
+
+#: core/includes/class-panel.php:2528
+msgid "You can add more shortcode parameters if you want to override the saved values."
+msgstr ""
+
+#: tip-countdown-generator.php:227
+msgid "Settings"
+msgstr ""
+

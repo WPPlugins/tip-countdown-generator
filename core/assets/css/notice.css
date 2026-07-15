@@ -1,0 +1,96 @@
+/* ===============================================
+   NOTICE SECTION
+   =============================================== */
+   
+.tipcg-notice {
+	width:100;
+	display:block;
+	border-color:#ec7063;
+	padding:25px
+}
+
+.tipcg-notice .dismiss-notice {
+	margin-top:5px;
+	font-size:12px;
+}
+
+.tipcg-notice .tipcg-noticedescription {
+	float:left;
+	font-size:14px;
+	width: 80%;
+}
+
+.wp-core-ui .tipcg-notice .button {
+	background: #ec7063;
+	border:solid 2px #ec7063;
+	color:#fff;
+	padding: 0 12px;
+	height:auto;
+	-webkit-transition: all .3s ease;
+	-moz-transition: all .3s ease;
+	-o-transition: all .3s ease;
+	transition: all .3s ease;
+	font-weight:bold
+}
+
+.wp-core-ui .tipcg-notice .button:hover ,
+.wp-core-ui .tipcg-notice .button:active ,
+.wp-core-ui .tipcg-notice .button:focus {
+	border-color: #e74c3c;
+	background-color:#e74c3c;
+	-webkit-box-shadow:none;
+    box-shadow:none;
+	color: #fff;
+}
+
+.wp-core-ui .tipcg-notice .button:first-of-type {
+	background: #f6f7f7;
+	border:solid 2px #ddd;
+	color: #000;
+	font-weight: 500;
+}
+
+.wp-core-ui .tipcg-notice .button:first-of-type:hover ,
+.wp-core-ui .tipcg-notice .button:first-of-type:active ,
+.wp-core-ui .tipcg-notice .button:first-of-type:focus {
+	background-color:#f0f0f1;
+}
+
+.tipcg-notice .dismiss-notice {
+    margin-top: 15px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.tipcg-notice p.notice-coupon-message {
+    padding: 0;
+    margin-top:15px;
+    margin-bottom:15px;
+}
+
+.tipcg-notice .notice-coupon-message .dashicon {
+    width: 15px;
+    height: 15px;
+    line-height: 17px;
+    font-size: 15px;
+    margin-right:5px;
+}
+
+@media screen and (min-width : 0px) and (max-width : 992px)  {
+		
+	.tipcg-notice .tipcg-noticedescription {
+		float:none;
+		width: 100%;
+	}
+	
+	.tipcg-notice .button {
+		margin-top:20px;
+		float:none;
+	}
+
+	.tipcg-notice .dismiss-notice {
+		margin-top:15px;
+		display:block
+	}
+
+}
