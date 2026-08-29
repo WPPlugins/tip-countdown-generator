@@ -3,9 +3,9 @@
 Contributors: alexvtn
 Donate link: https://www.themeinprogress.com
 Tags: countdown, timer, evegreen countdown, countdown-timer, evergreen countdown timer
-Tested up to: 7.0
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -77,6 +77,11 @@ You can see an example of all templates from the link below:
 4. Template 4 (Pro templates)
 
 == Changelog ==
+
+= 1.0.1 =
+Release date - August, 29 - 2026
+
+* Tested with WordPress 7.1
 
 = 1.0.0 =
 Release date - July 15, 2026
