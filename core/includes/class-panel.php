@@ -52,6 +52,7 @@ if ( ! class_exists( 'tipcg_panel' ) ) {
 			add_action( 'admin_menu', array( $this, 'admin_menu' ), 11 );
 			add_action( 'admin_init', array( $this, 'add_script' ), 11 );
 			add_action( 'admin_init', array( $this, 'save_option' ), 11 );
+			add_action( 'wp_ajax_tipcg_dismiss_upsell', array( $this, 'ajax_dismiss_upsell' ) );
 
 		}
 
@@ -102,13 +103,14 @@ if ( ! class_exists( 'tipcg_panel' ) ) {
 			$page     = isset( $_GET['page'] ) ? sanitize_key( wp_unslash( $_GET['page'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification
 
 			if ( $pagenow === 'admin.php' && 'tipcg_panel' === $page ) {
-				wp_enqueue_style( 'tipcg_panel', $file_dir . 'css/admin.css', array(), '2.5' );
+				wp_enqueue_style( 'tipcg_panel', $file_dir . 'css/admin.css', array(), TIPCG_VERSION );
+				wp_enqueue_style( 'tipcg_upsell', $file_dir . 'css/upsell.css', array( 'tipcg_panel' ), TIPCG_VERSION );
 				wp_enqueue_style( 'tipcg_free_pro_table', $file_dir . 'css/free_pro_table.css', array(), TIPCG_VERSION );
 				wp_enqueue_style( 'wp-jquery-ui-dialog' );
 				wp_enqueue_style( 'wp-color-picker' );
 				wp_enqueue_editor();
 				wp_enqueue_script( 'jquery-ui-datepicker' );
-				wp_enqueue_script( 'tipcg_panel_admin', $file_dir . 'js/admin.js', array( 'jquery', 'jquery-ui-datepicker', 'wp-color-picker' ), '2.3', true );
+				wp_enqueue_script( 'tipcg_panel_admin', $file_dir . 'js/admin.js', array( 'jquery', 'jquery-ui-datepicker', 'wp-color-picker' ), TIPCG_VERSION, true );
 				wp_localize_script(
 					'tipcg_panel_admin',
 					'tipcgAdminL10n',
@@ -118,8 +120,24 @@ if ( ! class_exists( 'tipcg_panel' ) ) {
 						'templateProUnavailable' => esc_html__( 'The selected template is available in the Pro version.', 'tip-countdown-generator' ),
 					)
 				);
+				wp_localize_script(
+					'tipcg_panel_admin',
+					'tipcgPluginData',
+					array( 'ajax_nonce' => wp_create_nonce( 'tipcg_ajax_action' ) )
+				);
 			}
 
+		}
+
+		/** Dismisses the upsell notice through AJAX. */
+		public function ajax_dismiss_upsell() {
+			if ( ! current_user_can( 'manage_options' ) ) {
+				wp_send_json_error( array( 'message' => __( 'Permission denied.', 'tip-countdown-generator' ) ), 403 );
+			}
+
+			check_ajax_referer( 'tipcg_ajax_action', 'nonce' );
+			update_option( 'tipcg_upsell_dismissed', true );
+			wp_send_json_success();
 		}
 
 		/**
@@ -1030,6 +1048,12 @@ if ( ! class_exists( 'tipcg_panel' ) ) {
 
 										break;
 
+							case 'upsell':
+
+								$this->render_upsell_box( $tcgForm );
+
+							break;
+
 										case 'import_export':
 
 											$this->import_export();
@@ -1053,6 +1077,52 @@ if ( ! class_exists( 'tipcg_panel' ) ) {
 				}
 
 			}
+		}
+
+		/**
+		 * Render the dismissible upgrade notice at the bottom of the settings form.
+		 *
+		 * @param tipcg_form $tcgForm Form helper instance.
+		 */
+		protected function render_upsell_box( $tcgForm ) {
+			if ( get_option( 'tipcg_upsell_dismissed', false ) ) {
+				return;
+			}
+
+			$comparison_url = admin_url( 'admin.php?page=tipcg_panel&tab=Free_vs_Pro#Free_vs_Pro' );
+			$upgrade_url    = TIPCG_UPGRADE_LINK . '?ref=2&campaign=tipcg-upsell';
+			$features       = array(
+				esc_html__( 'Recurring countdowns', 'tip-countdown-generator' ),
+				esc_html__( 'Additional countdown templates', 'tip-countdown-generator' ),
+				esc_html__( 'Countdown duplication', 'tip-countdown-generator' ),
+				esc_html__( 'Logged-in user tracking', 'tip-countdown-generator' ),
+				esc_html__( 'Advanced recurring availability rules', 'tip-countdown-generator' ),
+			);
+
+			$html  = '<div class="notice tipcg-upsell">';
+			$html .= '<button type="button" class="notice-dismiss tipcg-upsell-dismiss" aria-label="' . esc_attr__( 'Dismiss this upsell', 'tip-countdown-generator' ) . '"><span class="screen-reader-text">' . esc_html__( 'Dismiss this upsell', 'tip-countdown-generator' ) . '</span></button>';
+			$html .= '<div class="tipcg-upsell-inner">';
+			$html .= '<h3>' . esc_html__( 'Need more features?', 'tip-countdown-generator' ) . '</h3>';
+			$html .= '<strong>' . esc_html__( 'Upgrade to TIP Countdown Generator Pro to unlock premium features like...', 'tip-countdown-generator' ) . '</strong>';
+			$html .= '<ul class="tipcg-upsell-features-list">';
+			foreach ( $features as $feature ) {
+				$html .= '<li><span class="tipcg-upsell-icon dashicon dashicons dashicons-yes" aria-hidden="true"></span>' . $feature . '</li>';
+			}
+			$html .= '</ul>';
+			$html .= '<a class="tipcg-upsell-button" href="' . esc_url( $comparison_url ) . '">' . esc_html__( 'Free vs Pro', 'tip-countdown-generator' ) . '</a>';
+			$html .= '<a class="tipcg-upsell-button" href="' . esc_url( $upgrade_url ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Upgrade to premium', 'tip-countdown-generator' ) . '</a>';
+			$html .= '</div></div>';
+
+			$allowed_html                     = $tcgForm->get_allowed_html();
+			$allowed_html['button']            = array(
+				'type'       => true,
+				'class'      => true,
+				'aria-label' => true,
+			);
+			$allowed_html['h3']                = array();
+			$allowed_html['span']['aria-hidden'] = true;
+
+			echo wp_kses( $html, $allowed_html );
 		}
 
 		/**

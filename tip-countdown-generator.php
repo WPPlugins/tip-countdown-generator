@@ -4,7 +4,7 @@
  Plugin Name: TIP Countdown Generator
  Plugin URI: https://www.themeinprogress.com/tip-countdown-generator
  Description: Create Evergreen and fixed-date countdown timers for offers, webinars, launches, and promotional campaigns with clear deadlines.
- Version: 1.0.1
+ Version: 1.0.2
  Text Domain: tip-countdown-generator
  Author: ThemeinProgress
  Author URI: https://www.themeinprogress.com
@@ -27,7 +27,7 @@ define( 'TIPCG_FOLDER', dirname(__FILE__) );
 define( 'TIPCG_PLUGIN_FOLDER', plugins_url(false, __FILE__ ) );
 define( 'TIPCG_OPTION_KEY', 'tipcg_settings' );
 define( 'TIPCG_NAME', 'TIP Countdown Generator' );
-define( 'TIPCG_VERSION', '1.0.1' );
+define( 'TIPCG_VERSION', '1.0.2' );
 define( 'TIPCG_TRACKING_OPTION_KEY', 'tipcg_countdown_tracking' );
 define( 'TIPCG_TRACKING_CLEANUP_HOOK', 'tipcg_cleanup_tracking_data' );
 define( 'TIPCG_UPGRADE_LINK', 'https://www.themeinprogress.com/tip-countdown-generator-pro/' );
@@ -92,7 +92,6 @@ if( !class_exists( 'tipcg_init' ) ) {
 			require_once TIPCG_FOLDER . '/core/includes/class-panel.php';
 			require_once TIPCG_FOLDER . '/core/includes/class-tracking.php';
 			require_once TIPCG_FOLDER . '/core/includes/class-frontend.php';
-			require_once TIPCG_FOLDER . '/core/includes/class-notice.php';
 
 			$this->frontend = new tipcg_frontend();
 

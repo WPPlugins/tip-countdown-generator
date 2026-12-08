@@ -273,8 +273,12 @@ if ( ! class_exists( 'tipcg_form' ) ) {
 			foreach ($values as $k => $v ) {
 			
 				$html .= '<li';
+				if (0 === strpos($k, 'http')) {
+					$html .= ' id="upsell_link"';
+				} else {
+					$html .= ' id="' . esc_attr($k) . '"';
+				}
 				$html .= (str_replace(' ', '', $k) === $current) ? ' class="ui-state-active"' : '' ;
-				$html .= ' value="' . esc_attr( $k ) . '"';
 				$html .= '>';
 				
 				if (0 === strpos($k, 'http')) {

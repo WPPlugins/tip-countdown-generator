@@ -81,6 +81,18 @@
     }
 
     $(document).ready(function() {
+        $('.tipcg-upsell-dismiss').on('click', function() {
+            var $upsell = $(this).closest('.tipcg-upsell');
+
+            $upsell.fadeOut(200);
+            $.post(ajaxurl, {
+                action: 'tipcg_dismiss_upsell',
+                nonce: tipcgPluginData.ajax_nonce
+            }).fail(function() {
+                $upsell.show();
+            });
+        });
+
         toggleTypeBlocks();
         updateTemplatePreview();
         updateLiteTemplateState();

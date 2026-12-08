@@ -51,6 +51,10 @@ $tipcg_optpanel = array(
 		),
 
 		array(
+			'type' => 'upsell',
+		),
+
+		array(
 			'type' => 'end-form',
 		),
 

@@ -131,6 +131,8 @@ textarea:focus {
 
 #tipcg_panel_tabs li {
 	margin: 0;
+	background: none;
+	border: none;
 }
 
 #tipcg_panel_tabs li a {
@@ -147,6 +149,7 @@ textarea:focus {
 	margin: 0;
 	border: solid 1px #fafafa;
 	text-transform: uppercase;
+	border-radius: 50px;
 }
 
 #tipcg_panel_tabs li a:hover,
@@ -163,16 +166,16 @@ textarea:focus {
 	box-shadow: none;
 }
 
-#tipcg_panel_tabs .tipcg_panel_navigation li:nth-child(4) a {
-	background:#f22613;
-	color:#fff;
-	text-shadow:none;
-	border: solid 1px #d91e18;
-	border-radius: 2px;
+#tipcg_panel_tabs li#upsell_link a {
+    background: #f22613;
+	color: #fff;
+	line-height: 1;
 }
 
-#tipcg_panel_tabs .tipcg_panel_navigation li:nth-child(4) a:hover {
-	background:#d91e18;
+#tipcg_panel_tabs li#upsell_link a:hover ,
+#tipcg_panel_tabs li#upsell_link a:active ,
+#tipcg_panel_tabs li#upsell_link a:focus {
+  background:#d91e18;
 }
 
 /* ===============================================

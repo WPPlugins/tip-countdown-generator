@@ -3,9 +3,9 @@
 Contributors: alexvtn
 Donate link: https://www.themeinprogress.com
 Tags: countdown, timer, evegreen countdown, countdown-timer, evergreen countdown timer
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -77,6 +77,13 @@ You can see an example of all templates from the link below:
 4. Template 4 (Pro templates)
 
 == Changelog ==
+
+= 1.0.2 =
+Release date - December, 08 - 2026
+
+* Added: Option to hide the upsell notice in the plugin settings
+* Edit : Code optimized
+* Tested with WordPress 7.2
 
 = 1.0.1 =
 Release date - August, 29 - 2026
